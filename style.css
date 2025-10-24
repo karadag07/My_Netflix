@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+video,
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+header {
+    width: 100%;
+    height: 800px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(background.jpg);
+    background-position: center;
+    background-size: cover;
+    border-bottom: 8px solid gray;
+
+}
+
+
+header .baslik {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+header .baslik img {
+    max-width: 150px;
+    height: auto;
+}
+
+header .baslik-box select {
+    margin-right: 30px;
+    max-width: 120px;
+    height: 40px;
+    text-align: center;
+    border-radius: 5px;
+    border: 1px solid white;
+}
+
+header .baslik-box button {
+    width: 120px;
+    height: 40px;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+
+header .baslik2 {
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    text-align: center;
+    transform: translateY(-50%);
+    line-height: 50px;
+    color: white;
+}
+
+input[type="text"] {
+    height: 50px;
+    max-width: 500px;
+    width: 750%;
+    padding: 10px;
+    font-size: 17px;
+    border: none;
+    margin-top: 20px;
+}
+
+header .baslik2 button {
+    height: 50px;
+    width: 110px;
+    font-size: 17px;
+    background-color: red;
+    color: white;
+    margin-left: 10px;
+    border: none;
+}
+
+main {
+    border-bottom: 8px solid gray;
+
+}
+
+.main1 {
+    width: 100%;
+    height: 700px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 0 10%;
+}
+
+.main1 .görsel1 {
+    position: relative;
+    width: 50%;
+    flex: 1;
+}
+
+.main1 .metin1 {
+    width: 50%;
+    flex: 1;
+    font-size: 20px;
+    color: white;
+    line-height: 50px;
+}
+
+.main1 .görsel1 img {
+    width: 100%;
+    position: relative;
+    z-index: 3;
+}
+
+.main1 .görsel1 video {
+    position: absolute;
+    top: 20.5%;
+    left: 13%;
+    width: 73%;
+    z-index: 2;
+}
+
+.main1 .metin1 h1 {
+    font-size: 48px;
+    margin-bottom: 40px;
+
+}
+
+.main1 .metin1 h3 {
+    font-size: 25px
+}
+
+.main2 {
+    width: 100%;
+    height: 700px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 0 10%;
+}
+
+.main2 .metin2 {
+    width: 50%;
+    flex: 1;
+    color: white;
+}
+
+.main2 .metin2 {
+    width: 50%;
+    flex: 1;
+}
+
+.main2 .metin2 h1 {
+    font-size: 48px;
+    margin-bottom: 40px;
+}
+
+.main2 .metin2 h3 {
+    font-size: 25px;
+}
+
+
+.main3 {
+    width: 100%;
+    height: 700px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 0 10%;
+}
+
+.main3 .metin3 {
+    color: white;
+    width: 50%;
+    flex: 1;
+}
+
+.main3 .görsel3 {
+    width: 50%;
+    flex: 1;
+    position: relative;
+}
+
+.main3 .görsel3 img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+}
+
+.main3 .görsel3 video {
+    position: absolute;
+    top: 10.5%;
+    left: 18%;
+    height: 46%;
+    z-index: 0;
+}
+
+.main3 .metin3 h1 {
+    font-size: 48px;
+    margin-bottom: 40px;
+}
+
+.main3 .metin3 h3 {
+    font-size: 25px;
+}
+
+footer {
+    width: 100%;
+    max-height: 1200px;
+    background-color: black;
+    color: gray;
+    line-height: 40px;
+
+}
+
+footer .container {
+    padding: 50px;
+    text-align: left;
+
+}
+
+footer .linkler {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    padding: 0 10%;
+
+
+}
+
+footer .linkler ul {
+    list-style: none;
+    margin-right: 60px;
+}
+
+footer .container .linkler ul li a {
+    text-decoration: none;
+    color: gray;
+}
+
+footer .container .linkler ul li a:hover {
+    border-bottom: 2px solid gray;
+}
+
+.container p {
+    padding: 0 10%;
+
+}
+
+.container .select {
+    padding: 0 10%;
+
+}
+
+.container select {
+    width: 120px;
+    height: 40px;
+    text-align: center;
+    border: .5px solid gray;
+    background-color: black;
+    color: gray;
+
+}
